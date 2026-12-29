@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ro"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InfoPanels — Panourile tale solare, sub control / Your solar panels, under control</title>
-<meta name="description" content="InfoPanels gratuit pentru Android: producție solară azi și mâine, alerte meteo pentru panouri, notificări, rezumat dimineața și seara, widget. RO/EN.">
+<meta name="description" content="InfoPanels gratuit pentru Android: producție solară azi și mâine, alerte meteo pentru panouri, avertizări oficiale ANM, știri Info24News, notificări, rezumat dimineața și seara, widget. RO/EN.">
 <style>
 :root{--navy:#070b24;--navy2:#0d1440;--purple:#7c3aed;--pink:#ec4899;--orange:#f59e0b;--yellow:#facc15;--green:#22c55e;--text:#f5f7ff;--muted:#b9c2e8;--card:rgba(255,255,255,.06);--border:rgba(255,255,255,.14)}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
@@ -51,7 +51,7 @@ footer{text-align:center;color:var(--muted);padding:50px 20px 34px;border-top:1p
 <div class="hero"><span class="badge" data-i18n="badge">☀️ Gratuit • Panouri solare • Fără cont</span>
 <h1>Info<span class="grad">Panels</span></h1>
 <p class="sub" data-i18n="sub">Știi din timp cât produc panourile tale azi și mâine, primești alerte meteo pentru ele și un rezumat dimineața și seara. Totul reglabil: panouri, baterii, consum.</p>
-<div class="cta"><a class="btn btn-dl" href="https://dirjolnzbvbnhqnchdxs.supabase.co/storage/v1/object/public/downloads/InfoPanels-v8.apk">⬇️ <span data-i18n="dl">Descarcă gratuit pentru Android</span></a>
+<div class="cta"><a class="btn btn-dl" href="https://dirjolnzbvbnhqnchdxs.supabase.co/storage/v1/object/public/downloads/InfoPanels-v15.apk">⬇️ <span data-i18n="dl">Descarcă gratuit pentru Android (v15)</span></a>
 <a class="btn btn-ghost" href="#functii">✨ <span data-i18n="see">Vezi ce știe</span></a></div>
 <div class="mock"><div class="sun">☀️</div><div class="today" data-i18n="today">Azi și mâine, pentru panourile tale</div><div class="timer" data-i18n="timer">Producție estimată • vârf între ore • baterie</div>
 <div class="chips"><span data-i18n="c1">🔋 Conservă bateria</span><span class="on" data-i18n="c2">✅ Niciun pericol azi</span><span data-i18n="c3">🔔 Notificări meteo</span><span>RO / EN</span></div></div></div>
@@ -60,13 +60,14 @@ footer{text-align:center;color:var(--muted);padding:50px 20px 34px;border-top:1p
 <p class="lead" data-i18n="fP">Vremea și locația ta, transformate în cifre simple: cât produci, când e vârful și ce să faci cu bateria.</p>
 <div class="grid">
 <article class="card reveal"><span class="icon">☀️</span><h3 data-i18n="f1T">Producție azi, mâine, 7 zile</h3><p data-i18n="f1">Estimare în kWh pentru azi și mâine, grafic pe ore, vârf între ora X și ora X și prognoza pe 7 zile.</p></article>
-<article class="card reveal"><span class="icon">⚠️</span><h3 data-i18n="f2T">Alerte meteo pentru panouri</h3><p data-i18n="f2">Vânt cu rafale pe ore, grindină, furtună, ploaie torențială, ninsoare, îngheț și căldură mare — fiecare cu sfat simplu.</p></article>
+<article class="card reveal"><span class="icon">⚠️</span><h3 data-i18n="f2T">Alerte meteo pentru panouri</h3><p data-i18n="f2">Avertizări oficiale ANM pentru județul tău, plus vânt cu rafale pe ore, grindină, furtună, ploaie torențială, ninsoare, îngheț și căldură mare — fiecare cu sfat simplu.</p></article>
 <article class="card reveal"><span class="icon">🔔</span><h3 data-i18n="f3T">Notificări pe telefon</h3><p data-i18n="f3">Te anunță când apare un pericol nou pentru panouri și când e o versiune nouă a aplicației. Le poți opri oricând.</p></article>
 <article class="card reveal"><span class="icon">📋</span><h3 data-i18n="f4T">2 rezumate zilnice</h3><p data-i18n="f4">Dimineața la 07:30: cum e azi și dacă să conservi bateria. Seara la 20:00: cum va fi mâine pentru panourile tale.</p></article>
 <article class="card reveal"><span class="icon">🔋</span><h3 data-i18n="f5T">Baterii și consum, reglabil</h3><p data-i18n="f5">Câte panouri ai, ce putere, câte baterii, ce consum — totul se reglează, dacă mai adaugi în timp. Estimare de încărcare pe 48 de ore.</p></article>
 <article class="card reveal"><span class="icon">🌅</span><h3 data-i18n="f6T">Soarele zilei tale</h3><p data-i18n="f6">Răsărit, apus, ora albastră, ora de aur, cât durează ziua și dacă e mai lungă decât ieri. Plus widget pe ecranul telefonului.</p></article>
+<article class="card reveal"><span class="icon">📰</span><h3 data-i18n="f7T">Știri Info24News</h3><p data-i18n="f7">Banda de știri Info24News rulează sus și jos în aplicație și pe widget — titluri întregi, apăsarea deschide articolul. Se poate opri din Setări.</p></article>
 </div>
-<div class="note" data-i18n="note">Cinstit, ca între oameni: cifrele sunt estimări din prognoza meteo (Open-Meteo), nu date citite din invertorul tău, iar alertele sunt calculate din prognoză, nu sunt alerte oficiale ANM. Te ajută să-ți planifici ziua; producția reală poate diferi puțin.</div>
+<div class="note" data-i18n="note">Cinstit, ca între oameni: cifrele sunt estimări din prognoza meteo (Open-Meteo), nu date citite din invertorul tău, iar avertizările oficiale ANM sunt preluate direct de la ANM pentru județul tău. Te ajută să-ți planifici ziua; producția reală poate diferi puțin.</div>
 </section>
 
 <section><h2 data-i18n="sT">Cum începi</h2><p class="lead" data-i18n="sP">Trei pași, fără cont și fără înregistrare.</p>
@@ -78,7 +79,7 @@ footer{text-align:center;color:var(--muted);padding:50px 20px 34px;border-top:1p
 
 <section><div class="card reveal" style="text-align:center;padding:42px 30px"><h2 data-i18n="endT">Încearcă-l gratuit</h2>
 <p class="lead" data-i18n="endP">Android, RO/EN. Actualizările sunt opționale — primești notificare când apare una nouă, aplicația veche merge mai departe.</p>
-<a class="btn btn-dl" href="https://dirjolnzbvbnhqnchdxs.supabase.co/storage/v1/object/public/downloads/InfoPanels-v8.apk">⬇️ <span data-i18n="dl2">Descarcă InfoPanels</span></a></div></section>
+<a class="btn btn-dl" href="https://dirjolnzbvbnhqnchdxs.supabase.co/storage/v1/object/public/downloads/InfoPanels-v15.apk">⬇️ <span data-i18n="dl2">Descarcă InfoPanels</span></a></div></section>
 </div>
 <!-- INFO24-STATS-START -->
 <section id="info24-stats" aria-label="Statistici" style="max-width:980px;margin:34px auto 10px;padding:22px 16px;text-align:center;font-family:inherit">
@@ -113,18 +114,18 @@ api("hit","downloads").then(function(v){if(v!=null)show("st-downloads",v)}).catc
 <div data-i18n="foot">Știri • Buletine zilnice Teleorman, Olt &amp; Giurgiu — și aplicații gratuite pentru telefon și TV.</div>
 <div><a href="https://info24news.org" style="color:#f9a8d4;font-weight:800">info24news.org</a> · <a href="https://newtek3.github.io/parteneri/" style="color:#7dd3fc;font-weight:800" data-i18n="partners">Parteneri</a></div></footer>
 <script>
-const T={en:{badge:"☀️ Free • Solar panels • No account",sub:"Know in advance how much your panels produce today and tomorrow, get weather alerts for them and a summary in the morning and evening. Everything adjustable: panels, batteries, consumption.",dl:"Download free for Android",see:"See what it does",today:"Today and tomorrow, for your panels",timer:"Estimated production • peak between hours • battery",c1:"🔋 Save the battery",c2:"✅ No danger today",c3:"🔔 Weather notifications",
+const T={en:{badge:"☀️ Free • Solar panels • No account",sub:"Know in advance how much your panels produce today and tomorrow, get weather alerts for them and a summary in the morning and evening. Everything adjustable: panels, batteries, consumption.",dl:"Download free for Android (v15)",see:"See what it does",today:"Today and tomorrow, for your panels",timer:"Estimated production • peak between hours • battery",c1:"🔋 Save the battery",c2:"✅ No danger today",c3:"🔔 Weather notifications",
 fT:"The sun, translated for you",fP:"Your weather and location, turned into simple numbers: how much you produce, when the peak is and what to do with the battery.",
 f1T:"Production today, tomorrow, 7 days",f1:"kWh estimate for today and tomorrow, hourly chart, peak between hour X and hour X and the 7-day forecast.",
-f2T:"Weather alerts for panels",f2:"Wind gusts by hour, hail, storm, heavy rain, snow, frost and extreme heat — each with simple advice.",
+f2T:"Weather alerts for panels",f2:"Official ANM warnings for your county, plus wind gusts by hour, hail, storm, heavy rain, snow, frost and extreme heat — each with simple advice.",
 f3T:"Phone notifications",f3:"It alerts you when a new danger for the panels appears and when a new app version is available. You can turn them off anytime.",
 f4T:"2 daily summaries",f4:"Morning at 07:30: how today looks and whether to save the battery. Evening at 20:00: how tomorrow will be for your panels.",
 f5T:"Batteries and consumption, adjustable",f5:"How many panels, what power, how many batteries, what consumption — everything adjusts if you add more over time. 48-hour charge estimate.",
 f6T:"Your day's sun",f6:"Sunrise, sunset, blue hour, golden hour, how long the day is and whether it is longer than yesterday. Plus a home-screen widget.",
-note:"Honestly, between people: the numbers are estimates from the weather forecast (Open-Meteo), not data read from your inverter, and the alerts are calculated from the forecast, not official ANM alerts. They help you plan your day; real production may differ a little.",
+note:"Honestly, between people: the numbers are estimates from the weather forecast (Open-Meteo), not data read from your inverter, and official ANM warnings are taken directly from ANM for your county. They help you plan your day; real production may differ a little.",
 sT:"How you start",sP:"Three steps, no account and no registration.",s1T:"Download the app",s1:"Free, for Android phones.",s2T:"Set up your system",s2:"Panels, batteries, consumption and your locality.",s3T:"Get the summaries",s3:"Morning and evening, plus alerts when weather threatens the panels.",
 endT:"Try it free",endP:"Android, RO/EN. Updates are optional — you get a notification when a new one appears, the old app keeps working.",dl2:"Download InfoPanels",
-foot:"News • Daily bulletins Teleorman, Olt & Giurgiu — and free apps for phone and TV.",partners:"Partners"}};
+f7T:"Info24News news",f7:"The Info24News news band scrolls at the top and bottom of the app and on the widget — full headlines, tap to open the article. Can be turned off in Settings.",foot:"News • Daily bulletins Teleorman, Olt & Giurgiu — and free apps for phone and TV.",partners:"Partners"}};
 const original={};document.querySelectorAll('[data-i18n]').forEach(el=>original[el.dataset.i18n]=el.innerHTML);
 function setLang(l){document.documentElement.lang=l;document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;el.innerHTML=(l==='en'&&T.en[k])?T.en[k]:original[k]});
 document.getElementById('btn-ro').classList.toggle('active',l==='ro');document.getElementById('btn-en').classList.toggle('active',l==='en');
